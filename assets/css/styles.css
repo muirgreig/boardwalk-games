@@ -25,3 +25,13 @@ h1, h2, h3 {
 .sub-heading-color{
     color: var(--highlight-color-light);
 }
+
+/* Navbar */
+
+#navbar {
+    background-color: var(--primary-color);
+}
+
+#navbar .logo {
+    width: 30px;
+}
