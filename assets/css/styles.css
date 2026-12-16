@@ -20,7 +20,15 @@ body {
 h1, h2, h3 {
     font-family: var(--secondary-font);
     color: var(--primary-color);
+    
+}
+
+h1, h2 {
     text-transform: uppercase;
+}
+
+h2 {
+    margin-bottom: 2rem;
 }
 
 .sub-heading-color {
@@ -47,4 +55,47 @@ h1, h2, h3 {
 
 #header .lead {
     font-family: var(--secondary-font);
+}
+
+/* Services */
+#services .card-footer {
+    font-weight: bold;
+    color: var(--highlight-color);
+    background-color: transparent;
+}
+
+#services .card {
+    margin-bottom: 1.5rem;
+}
+
+/* Media Queries */
+/* Medium devices */
+@media screen and (min-width: 768px) {
+    /* Make all serice cards same height */
+    #services .card-body { 
+        min-height: 191px;
+    }
+}
+/* Large devices */
+@media screen and (min-width: 992px) {
+    /* Make all serice cards same height */
+    #services .card-body { 
+        min-height: auto;
+    }
+}
+
+/* xLarge devices */
+@media screen and (min-width: 1200px) {
+    /* Make all serice cards same height */
+    #services .card-body { 
+        min-height: 220px;
+    }
+}
+
+/* xxLarge devices */
+@media screen and (min-width: 1400px) {
+    /* Make all serice cards same height */
+    #services .card-body { 
+        min-height: 195px;
+    }
 }
