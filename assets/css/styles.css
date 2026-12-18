@@ -68,6 +68,12 @@ h2 {
     margin-bottom: 1.5rem;
 }
 
+/* Game Library cards */
+
+#new-games .card, #fav-games .card {
+    border: none;
+}
+
 /* Media Queries */
 /* Medium devices */
 @media screen and (min-width: 768px) {
