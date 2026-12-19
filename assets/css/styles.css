@@ -95,10 +95,10 @@ h2 {
 /* Events Section */
 
 #events .table {
-    font-size: 1rem;
+    font-size: 0.75rem;
 }
 
-/* Game Library cards */
+/* Game Library cards */    
 
 #new-games .card, #fav-games .card {
     border: none;
