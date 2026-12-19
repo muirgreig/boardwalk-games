@@ -92,6 +92,12 @@ h2 {
     margin-bottom: 1.5rem;
 }
 
+/* Events Section */
+
+#events .table {
+    font-size: 1rem;
+}
+
 /* Game Library cards */
 
 #new-games .card, #fav-games .card {
