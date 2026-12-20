@@ -15,6 +15,7 @@
 /* Global styles */
 body {
     font-family: var(--primary-font);
+    padding-top: 57.64px; /* Pushes top of header under Navbar */
 }
 
 h1, h2, h3 {
