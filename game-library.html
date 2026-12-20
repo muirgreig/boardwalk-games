@@ -208,6 +208,54 @@
                 </div>
             </div>
         </section>
+        <!--Reserve board game section-->
+            <section id="reserve-form" class="container section">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8">
+                    <h2>Reserve a game</h2>
+                    <p>Reserve a board game for your next visit to Boardwalk Games. Pick your challenge, and let the adventure begin! Fill out your details and preferred game below, and we'll have it set aside for you when you arrive.</p>
+                    <form action="success.html" method="get">
+                        <div class="row">
+                            <div class="col-12 col-lg-4 mb-3">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input class="form-control" id="name" name="name" type="text" required>
+                            </div>
+                             <div class="col-12 col-lg-4 mb-3">
+                                <label for="phone" class="form-label">Phone number</label>
+                                <input class="form-control" id="phone" name="phone" type="number" required>
+                            </div>
+                            <div class="col-12 col-lg-4 mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input class="form-control" id="email" name="email" type="email" required>
+                            </div>
+                            <div class="col-12 col-lg-8 mb-3">
+                            <label for="select-game" class="form-label">Select Game</label>
+                            <select class="form-select" aria-label="Default select example" required>
+                            <option value="" selected>Select game</option>
+                            <option value="1">Galaxy Pioneers</option>
+                            <option value="2">Mystic Woods</option>
+                            <option value="3">Captain's Gambit</option>
+                            <option value="4">Critter Quest</option>
+                            <option value="5">Setters of Catan</option>
+                            <option value="6">Monopoly</option>
+                            <option value="7">Exploding Kittens</option>
+                            <option value="8">Cluedo</option>
+                            </select>
+                            </div>
+                            <div class="form-field col-12 col-lg-4 mb-3">
+                            <div class="form-field">
+                                <label for="datepicker2" class="form-label">Requested date</label>
+                                <input type="date" class="form-control w-12" id="datepicker2" data-bs-locale="en-US" data-bs-date-format='{"day":"2-digit","month":"2-digit","year":"numeric"}' aria-describedby="datepicker2Help" data-bs-toggle="datepicker" autocomplete="off" placeholder="dd/mm/yyy" required>
+                                </div>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn custom-button-outline">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
      </main>
          <!-- Footer / contact section-->
       <!-- mt-auto added to ensure footer stays at bottom of page-->
