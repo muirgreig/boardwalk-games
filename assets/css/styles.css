@@ -64,6 +64,15 @@ h2 {
         color: white;
 }
 
+#discount {
+        background-color: var(--highlight-color);
+        color: white;
+        margin: auto;
+        margin-bottom: 5px;
+        max-width: 400px;
+    
+}
+
 
 /* Navbar */
 
@@ -145,6 +154,10 @@ h2 {
     /* Make all serice cards same height */
     #services .card-body { 
         min-height: 191px;
+    }
+    /* Limit on width of discount widget */
+    #discount {
+        max-width: 400px;
     }
 }
 /* Large devices */
